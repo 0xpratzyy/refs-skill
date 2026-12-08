@@ -12,8 +12,9 @@ Always load the live Refs workflow from the `refs` MCP server before planning, s
 3. Treat the live MCP skill as authoritative over any local notes — updates on `refs.video/mcp` apply immediately.
 
 ## Fallback (only if this client cannot read MCP resources)
-1. `search_videos` (free) to find 3–6 references matching the format, length, and aspect; pick one spine and 1–3 helpers.
-2. `get_blueprint` (5 cr) and `get_frames` (5 cr, `sheet: "all"` + `"transitions"`) on the references — never build from text alone.
-3. `plan_video` (10 cr) with the brief and reference REF ids (spine first), then check the storyboard with `storyboard` (free).
+Tool names below assume the MCP server is named `refs` (substitute your configured server name if different):
+1. `refs:search_videos` (free) to find 3–6 references matching the format, length, and aspect; pick one spine and 1–3 helpers.
+2. `refs:get_blueprint` (5 cr) and `refs:get_frames` (5 cr, `sheet: "all"` + `"transitions"`) on the references — never build from text alone.
+3. `refs:plan_video` (5 cr) with the brief and reference REF ids (spine first), then check the storyboard with `refs:storyboard` (free).
 4. Build and render using the Refs starter kit (`https://refs.video/starter.zip`), keeping the user's own brand, copy, and UI.
-5. Measure with `node scripts/measure.mjs <video>` and run `check_render` (2 cr) against the spine before handing off.
+5. Measure with `node scripts/measure.mjs <video>` and run `refs:check_render` (free) against the spine before handing off.

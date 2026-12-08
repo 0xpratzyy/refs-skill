@@ -1,0 +1,15 @@
+{
+  "name": "refs",
+  "owner": {
+    "name": "Refs",
+    "url": "https://refs.video"
+  },
+  "plugins": [
+    {
+      "name": "refs",
+      "source": "./",
+      "description": "The Refs MCP plus the refs-launch-film thin-trigger skill: launch videos planned and built from real, measured references."
+    }
+  ],
+  "description": "Refs for Claude: launch videos planned and built from 5,400+ real, measured launch films."
+}

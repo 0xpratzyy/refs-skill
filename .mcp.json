@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "refs": {
+      "type": "http",
+      "url": "https://refs.video/mcp"
+    }
+  }
+}

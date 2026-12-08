@@ -1,0 +1,21 @@
+{
+  "name": "refs",
+  "version": "1.0.0",
+  "description": "Plan and build launch videos from 5,400+ real, measured launch films: find references, storyboard, build with the starter kit and check your render against the reference. Connects the Refs MCP (refs.video) and adds the lightweight trigger skill.",
+  "author": {
+    "name": "Refs",
+    "url": "https://refs.video"
+  },
+  "homepage": "https://refs.video/connect",
+  "keywords": [
+    "video",
+    "launch film",
+    "product demo",
+    "remotion",
+    "references",
+    "storyboard",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://refs.video/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

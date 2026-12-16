@@ -1,0 +1,14 @@
+{
+  "name": "refs-starter-html",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Refs starter kit: the no-framework route (index.html + Playwright capture)",
+  "type": "module",
+  "scripts": {
+    "preview": "node capture.mjs --serve",
+    "capture": "node capture.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.64.0"
+  }
+}

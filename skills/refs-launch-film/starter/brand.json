@@ -1,0 +1,18 @@
+{
+  "product": "Acme",
+  "font": "Inter",
+  "font_file": null,
+  "bg": "#0B0B0D",
+  "ink": "#F2EFE8",
+  "accents": ["#FF7A45", "#7AA2FF"],
+  "logo": "assets/logo.svg",
+  "cta_text": "Try Acme free",
+  "cta_url": "acme.example",
+  "output": {
+    "size": "1920x1080",
+    "fps": 30,
+    "motion_blur": true,
+    "blur_samples": 8,
+    "shutter_angle": 180
+  }
+}

@@ -1,30 +1,37 @@
-# Refs Skill (`refs-launch-film`)
+# Refs for Claude Code (`refs` plugin)
 
-Lightweight trigger skill and Claude Code plugin for [Refs](https://refs.video) — a library of 5,400+ launch videos taken apart shot by shot.
+Plan and build launch videos, product demos, teasers and UGC ads from [Refs](https://refs.video): a library of more than 12,000 launch films taken apart shot by shot (cut timing, pacing, hook, palette, type, motion, sound, and a written blueprint).
 
-## How it works
+The plugin adds three things:
 
-This package installs a thin local trigger (`skills/refs-launch-film/SKILL.md`) so Claude Code, Codex, Cursor, and Claude Desktop automatically activate the Refs workflow whenever you ask to plan, storyboard, or build a launch video, demo, teaser, or UGC ad.
-
-On activation, your agent reads the live workflow directly from the Refs MCP server (`skill://refs-launch-film/SKILL.md`, `craft.md`, and `review.md`), so updates on `refs.video/mcp` apply immediately with no reinstall.
+- **The Refs MCP** (`https://refs.video/mcp`, in `.mcp.json`): search the library, read blueprints and frame sheets, plan a film from 1–5 references, check a storyboard, and score your render against the reference. Sign-in is OAuth; searching is free with a Refs account, and blueprints, frames, planning and render checks come with Refs Pro.
+- **The `refs-launch-film` skill** (`skills/refs-launch-film/`: `SKILL.md`, `craft.md`, `review.md`): the full workflow from brief to reviewed film. It runs from these files; nothing is fetched to replace them.
+- **The Refs starter kit v1.0.0** (`skills/refs-launch-film/starter/`): Remotion and HTML templates timed from a blueprint, encode and loudness scripts, and `scripts/measure.mjs` for `check_render`. It ships inside the plugin, with `package-lock.json` for both routes, so `npm ci` installs exactly the tested versions. Claude copies it into your project; it never downloads it.
 
 ## Install
 
-### Claude Code, Codex, or Cursor (skills CLI)
-
-```sh
-npx skills add 0xpratzyy/refs-skill
-```
-
-Make sure the Refs MCP is connected as well (`https://refs.video/connect`).
-
-### Claude Code plugin (MCP + skill together)
+In Claude Code:
 
 ```text
 /plugin marketplace add 0xpratzyy/refs-skill
 /plugin install refs@refs
 ```
 
-### Claude Desktop / Cowork
+Then sign in to Refs when Claude first calls a tool. Building and rendering need Node 20+ and ffmpeg.
 
-Download `refs-launch-film.zip` from `https://refs.video/skills/refs-launch-film.zip` and upload it under **Customize → Skills**.
+## Use it
+
+Ask for what you want to make, for example: *"Make a 30-second launch film for my changelog tool, in the style of Linear's launches."* Claude finds references, studies their blueprints and frames, plans and storyboards with you, builds with the starter kit, and checks the render against the reference before handing it over.
+
+## Versions
+
+Each release pins its skill text and its starter kit. The same kit is published once at `https://refs.video/starter/refs-starter-1.0.0.zip` (SHA-256 `37e24d1eb506f0e02b8954adae2e2594b570ad71d88351cf39e0dfdf77cd766e`) for people who use the MCP without this plugin; that copy never changes, and a new kit gets a new version and checksum.
+
+## Links
+
+- Setup and docs: https://refs.video/connect
+- Privacy: https://refs.video/privacy
+- Terms: https://refs.video/terms
+- Support: support@refs.video
+
+MIT licensed (the plugin, skill and starter kit). Films in the library stay their makers'.

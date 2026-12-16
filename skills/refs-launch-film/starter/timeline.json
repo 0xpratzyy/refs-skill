@@ -1,0 +1,453 @@
+{
+  "sample": "Reduced, anonymised copy of a real v2.1 timeline (a dark 15 s 2:1 product film at 60 fps). Replace this file with yours: get_blueprint(\"REF-####\", format: \"json\") and save its \"timeline\" field here.",
+  "version": 2.1,
+  "id": "sample",
+  "ref": "REF-SAMPLE",
+  "source": null,
+  "measured_at": "2026-10-10T17:02:39",
+  "video": {
+    "width": 1440,
+    "height": 720,
+    "fps": 60.0,
+    "duration_s": 15.168,
+    "aspect": "2:1",
+    "frames": 910,
+    "cadence": {
+      "unique_fps": 19.8,
+      "hold_share": 0.67,
+      "label": "threes",
+      "moving_frames": 9,
+      "confidence": 0.0,
+      "optional": true
+    }
+  },
+  "shots": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 15.167,
+      "dur": 15.167,
+      "start_frame": 0,
+      "end_frame": 910,
+      "transition_in": {"type": "start", "frames": 108, "confidence": 1.0, "fade": "from_black"},
+      "camera": {
+        "move": "static",
+        "pan_x_pct_s": 0.0,
+        "pan_y_pct_s": 0.0,
+        "zoom_per_s": 1.0,
+        "roll_deg_s": 0.0,
+        "ease": "hold",
+        "speed": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "peak_speed_pct_s": 0.0,
+        "confidence": 0.53,
+        "total": {"dx_pct": 0.0, "dy_pct": 0.0, "scale": 1.0, "roll_deg": 0.0, "seconds": 15.167}
+      },
+      "motion_energy": 0.01,
+      "blur": 0.49,
+      "luma": {"mean": 0.025, "p95": 0.075},
+      "palette": [
+        {"hex": "#050405", "share": 0.97},
+        {"hex": "#302E32", "share": 0.02},
+        {"hex": "#5E5D5D", "share": 0.01},
+        {"hex": "#A4A2A4", "share": 0.0}
+      ],
+      "text": [
+        {
+          "text": "Idea",
+          "first": 4.0,
+          "last": 4.0,
+          "box": [0.254, 0.556, 0.128, 0.102],
+          "line_h_pct": 5.33,
+          "cap_h_px_1080": 35,
+          "angle_deg": 11.3,
+          "conf": 1.0
+        },
+        {
+          "text": "Build",
+          "first": 6.0,
+          "last": 8.75,
+          "box": [0.196, 0.37, 0.154, 0.111],
+          "line_h_pct": 5.93,
+          "cap_h_px_1080": 49,
+          "angle_deg": 10.0,
+          "conf": 1.0
+        },
+        {
+          "text": "Brand",
+          "first": 11.75,
+          "last": 15.0,
+          "box": [0.461, 0.463, 0.153, 0.081],
+          "line_h_pct": 8.12,
+          "cap_h_px_1080": 78,
+          "angle_deg": 0.0,
+          "conf": 1.0
+        }
+      ],
+      "internal_changes": [
+        {
+          "t": 1.75,
+          "frame": 105,
+          "type": "focus_pull",
+          "frames": 40,
+          "confidence": 0.53,
+          "what": "comes into focus (edge sharpness x2.0)"
+        },
+        {
+          "t": 3.667,
+          "frame": 220,
+          "type": "cut",
+          "frames": 0,
+          "confidence": 1.0,
+          "what": "hard cut that v1 did not split on (dark frames)"
+        },
+        {
+          "t": 3.833,
+          "frame": 230,
+          "type": "focus_pull",
+          "frames": 60,
+          "confidence": 0.47,
+          "what": "goes out of focus (edge sharpness x0.6)"
+        },
+        {
+          "t": 8.933,
+          "frame": 536,
+          "type": "cut",
+          "frames": 0,
+          "confidence": 1.0,
+          "what": "hard cut that v1 did not split on (dark frames)"
+        },
+        {
+          "t": 9.75,
+          "frame": 585,
+          "type": "focus_pull",
+          "frames": 40,
+          "confidence": 0.48,
+          "what": "comes into focus (edge sharpness x1.7)"
+        },
+        {
+          "t": 11.633,
+          "frame": 698,
+          "type": "dip_to_dark",
+          "frames": 5,
+          "confidence": 1.0,
+          "what": "drops to 0% of the light, then the next picture comes up"
+        }
+      ],
+      "highlights": [
+        {
+          "hex": "#39383A",
+          "share": 0.55,
+          "hue_deg": null,
+          "chroma": 1.5,
+          "luma": 0.221,
+          "temperature": "cool",
+          "kelvin": 6770
+        },
+        {
+          "hex": "#777677",
+          "share": 0.25,
+          "hue_deg": null,
+          "chroma": 0.9,
+          "luma": 0.464,
+          "temperature": "cool",
+          "kelvin": 6530
+        },
+        {
+          "hex": "#D8D7D8",
+          "share": 0.2,
+          "hue_deg": null,
+          "chroma": 0.6,
+          "luma": 0.843,
+          "temperature": "cool",
+          "kelvin": 6510
+        }
+      ],
+      "accents": [
+        {"hex": "#2E2B5D", "hue_deg": 299.0, "chroma": 33.6, "share": 0.0006},
+        {"hex": "#642C2B", "hue_deg": 27.0, "chroma": 28.1, "share": 0.0002},
+        {"hex": "#3E4D7C", "hue_deg": 286.0, "chroma": 29.5, "share": 0.0002}
+      ],
+      "focus": {
+        "box": [0, 0.14, 1.0, 0.86],
+        "sharp_sigma_px_1080": 3.2,
+        "in_focus_share": 0.54,
+        "blur_px_1080": 7.1,
+        "out_of_focus_share": 0.03,
+        "confidence": 0.53,
+        "by_part": [
+          {
+            "start": 0.0,
+            "end": 3.667,
+            "box": [0.33, 0.29, 0.33, 0.43],
+            "sharp_sigma_px_1080": 3.2,
+            "in_focus_share": 0.48,
+            "blur_px_1080": null,
+            "confidence": 0.6,
+            "why": "no defocused detail: everything with edges is about equally sharp (deep focus, or flat backgrounds)"
+          },
+          {
+            "start": 3.667,
+            "end": 8.933,
+            "box": [0, 0.14, 1.0, 0.86],
+            "sharp_sigma_px_1080": 3.2,
+            "in_focus_share": 0.56,
+            "blur_px_1080": null,
+            "confidence": 0.6,
+            "why": "no defocused detail: everything with edges is about equally sharp (deep focus, or flat backgrounds)"
+          },
+          {
+            "start": 8.933,
+            "end": 11.633,
+            "box": [0.33, 0, 0.67, 0.86],
+            "sharp_sigma_px_1080": 3.7,
+            "in_focus_share": 0.6,
+            "blur_px_1080": 7.0,
+            "out_of_focus_share": 0.12,
+            "confidence": 0.63
+          },
+          {
+            "start": 11.717,
+            "end": 15.167,
+            "box": [0.33, 0.43, 0.33, 0.14],
+            "sharp_sigma_px_1080": 2.4,
+            "in_focus_share": 1.0,
+            "blur_px_1080": null,
+            "confidence": 0.32,
+            "why": "no defocused detail: everything with edges is about equally sharp (deep focus, or flat backgrounds)"
+          }
+        ]
+      },
+      "element_motion": {
+        "move": "scale_up",
+        "dx_pct_s": 0.09,
+        "dy_pct_s": -0.9,
+        "zoom_per_s": 1.0341,
+        "roll_deg_s": 0.63,
+        "ease": "irregular",
+        "speed": [0.42, 0.53, 0.83, 1.0, 0.93, 0.71, 0.39, 0.29, 0.3, 0.32, 0.37, 0.39, 0.4, 0.44, 0.42, 0.43, 0.41, 0.5, 0.64, 0.61, 0.57, 0.57, 0.62, 0.56, 0.52, 0.47, 0.48, 0.49, 0.49, 0.5, 0.48, 0.49, 0.47, 0.48, 0.49, 0.48, 0.62, 0.71, 0.72, 0.52, 0.41, 0.42, 0.43, 0.39, 0.36, 0.39, 0.35, 0.33, 0.32, 0.3, 0.42, 0.58, 0.69, 0.63, 0.56, 0.62, 0.57, 0.57, 0.53, 0.51, 0.51, 0.48, 0.47, 0.4, 0.36, 0.38, 0.36, 0.36, 0.37, 0.34, 0.31, 0.24, 0.25, 0.24, 0.24, 0.24, 0.24, 0.25, 0.24, 0.22, 0.2, 0.23, 0.22, 0.22, 0.24, 0.24, 0.23, 0.22, 0.24, 0.16, 0.02, 0, 0.06, 0.13, 0.17, 0.2, 0.15, 0.07, 0.05, 0.05, 0.01, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.19, 0.52, 0.57],
+        "peak_speed_pct_s": 4.85,
+        "region": [0.17, 0.13, 0.34, 0.42],
+        "moving_share": 0.58,
+        "confidence": 0.8,
+        "total": {"dx_pct": 0.82, "dy_pct": -7.96, "scale": 1.3446, "roll_deg": 5.52, "seconds": 8.833},
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 3.583,
+            "move": "complex",
+            "pan_x_pct_s": -0.22,
+            "pan_y_pct_s": 0.15,
+            "zoom_per_s": 1.0412,
+            "roll_deg_s": 1.51,
+            "ease": "irregular",
+            "total": {"dx_pct": -0.8, "dy_pct": 0.54, "scale": 1.1557, "roll_deg": 5.4, "seconds": 3.583}
+          },
+          {
+            "start": 3.667,
+            "end": 7.0,
+            "move": "scale_up",
+            "pan_x_pct_s": 0.51,
+            "pan_y_pct_s": -1.74,
+            "zoom_per_s": 1.0377,
+            "roll_deg_s": -0.29,
+            "ease": "linear",
+            "total": {"dx_pct": 1.69, "dy_pct": -5.81, "scale": 1.1314, "roll_deg": -0.97, "seconds": 3.333}
+          },
+          {
+            "start": 7.0,
+            "end": 8.917,
+            "move": "complex",
+            "pan_x_pct_s": -0.04,
+            "pan_y_pct_s": -1.4,
+            "zoom_per_s": 1.0146,
+            "roll_deg_s": 0.57,
+            "ease": "linear",
+            "total": {"dx_pct": -0.07, "dy_pct": -2.69, "scale": 1.0282, "roll_deg": 1.09, "seconds": 1.917}
+          },
+          {
+            "start": 9.0,
+            "end": 11.583,
+            "move": "static",
+            "pan_x_pct_s": 0.0,
+            "pan_y_pct_s": 0.0,
+            "zoom_per_s": 1.0,
+            "roll_deg_s": 0.0,
+            "ease": "hold",
+            "total": {"dx_pct": 0.0, "dy_pct": 0.0, "scale": 1.0, "roll_deg": 0.0, "seconds": 2.583}
+          },
+          {
+            "start": 11.75,
+            "end": 15.083,
+            "move": "static",
+            "pan_x_pct_s": 0.0,
+            "pan_y_pct_s": 0.0,
+            "zoom_per_s": 1.0,
+            "roll_deg_s": 0.0,
+            "ease": "hold",
+            "total": {"dx_pct": 0.0, "dy_pct": 0.0, "scale": 1.0, "roll_deg": 0.0, "seconds": 3.333}
+          }
+        ],
+        "track": [
+          {"t": 0.0, "box": [0.279, 0.319, 0.545, 0.264], "moving": true},
+          {"t": 1.0, "box": [0.272, 0.283, 0.354, 0.158], "moving": true},
+          {"t": 2.0, "box": [0.268, 0.297, 0.275, 0.203], "moving": true},
+          {"t": 3.0, "box": [0.257, 0.237, 0.278, 0.271], "moving": true},
+          {"t": 4.0, "box": [0.175, 0.013, 0.419, 0.7], "moving": true},
+          {"t": 5.0, "box": [0.16, 0.026, 0.633, 0.729], "moving": true},
+          {"t": 6.0, "box": [0.163, 0.136, 0.218, 0.435], "moving": true},
+          {"t": 7.0, "box": [0.165, 0.108, 0.362, 0.46], "moving": true},
+          {"t": 8.0, "box": [0.168, 0.132, 0.629, 0.419], "moving": true},
+          {"t": 9.0, "box": [0.189, 0.083, 0.611, 0.457], "moving": true},
+          {"t": 10.0, "box": [0.113, 0.043, 0.502, 0.396], "moving": true},
+          {"t": 11.0, "box": [0.113, 0.043, 0.502, 0.396], "moving": false},
+          {"t": 12.0, "box": [0.398, 0.464, 0.196, 0.064], "moving": false},
+          {"t": 13.0, "box": [0.398, 0.464, 0.196, 0.064], "moving": false},
+          {"t": 14.0, "box": [0.398, 0.464, 0.196, 0.064], "moving": false},
+          {"t": 15.0, "box": [0.398, 0.464, 0.196, 0.064], "moving": true}
+        ]
+      },
+      "cadence": {
+        "moving_frames": 9,
+        "unique_fps": 20.0,
+        "hold_share": 0.67,
+        "label": "threes",
+        "confidence": 0.0,
+        "optional": true
+      },
+      "transition_out": {"type": "fade_to_black", "frames": 79, "confidence": 0.7}
+    }
+  ],
+  "brightness": {
+    "step_s": 0.25,
+    "mean": [0.001, 0.005, 0.009, 0.013, 0.019, 0.03, 0.031, 0.033, 0.036, 0.037, 0.037, 0.037, 0.038, 0.038, 0.039, 0.026, 0.026, 0.026, 0.025, 0.026, 0.026, 0.028, 0.029, 0.03, 0.031, 0.032, 0.034, 0.036, 0.037, 0.039, 0.04, 0.041, 0.042, 0.043, 0.043, 0.043, 0.028, 0.029, 0.03, 0.03, 0.031, 0.031, 0.031, 0.031, 0.031, 0.03, 0.03, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.007, 0.006, 0.006, 0.005, 0.004, 0.002],
+    "p95": [0, 0.004, 0.012, 0.02, 0.031, 0.075, 0.086, 0.09, 0.114, 0.114, 0.114, 0.114, 0.114, 0.118, 0.118, 0.098, 0.094, 0.09, 0.086, 0.086, 0.086, 0.086, 0.09, 0.094, 0.098, 0.102, 0.11, 0.118, 0.125, 0.133, 0.137, 0.145, 0.149, 0.149, 0.149, 0.149, 0.088, 0.09, 0.094, 0.098, 0.102, 0.102, 0.102, 0.102, 0.102, 0.102, 0.098, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  },
+  "audio": {
+    "has_audio": true,
+    "tempo": {
+      "bpm": 92.29,
+      "confidence": 0.45,
+      "first_downbeat_s": 0.952,
+      "beats": [0.952, 1.585, 2.247, 2.827, 3.431, 4.063, 4.719, 5.393, 6.031, 6.664, 7.384, 8.052, 8.725, 9.369, 10.054, 10.687, 11.366, 12.011, 12.643, 13.264],
+      "downbeats": [0.952, 3.431, 6.031, 8.725, 11.366],
+      "grid": "tracked",
+      "pulse": {"autocorr": 0.206, "stability": 0.56, "ibi_cv": 0.047, "grid_residual_ms": 49.2},
+      "downbeat_confidence": 0.31,
+      "beat_period_s": 0.6502
+    },
+    "key": {"name": "Bb minor", "confidence": 0.0, "runner_up": "A minor", "r": 0.32},
+    "loudness": {"integrated_lufs": -18.2, "true_peak_dbfs": -3.8, "range_lu": 3.2},
+    "energy": {
+      "step_s": 0.5,
+      "rms_db": [-47.9, -21.6, -10.1, -10.6, -15.2, -17.7, -18.1, -17.7, -19.6, -14.1, -17.9, -22.4, -19.2, -21.2, -15.1, -21.3, -12.6, -21.6, -19.7, -20.9, -14.2, -21.8, -18.5, -11.6, -12.1, -16.7, -20.4, -29.6, -34.4, -41.4, -52.5]
+    },
+    "sections": [
+      {"start": 0.0, "end": 4.0, "label": "steady", "rms_db": -14.7},
+      {"start": 4.0, "end": 9.5, "label": "steady", "rms_db": -17.4},
+      {"start": 9.5, "end": 15.17, "label": "steady", "rms_db": -17.2}
+    ],
+    "cues": [
+      {
+        "t": 0.488,
+        "kind": "tonal",
+        "strength": 0.88,
+        "dur_s": 3.14,
+        "near_cut": false,
+        "on_beat": false,
+        "shot": 1
+      },
+      {
+        "t": 1.045,
+        "kind": "tonal",
+        "strength": 1.0,
+        "dur_s": 1.25,
+        "near_cut": false,
+        "on_beat": false,
+        "shot": 1
+      },
+      {
+        "t": 2.833,
+        "kind": "tonal",
+        "strength": 0.82,
+        "dur_s": 0.07,
+        "near_cut": false,
+        "on_beat": true,
+        "shot": 1
+      },
+      {
+        "t": 4.714,
+        "kind": "tonal",
+        "strength": 0.83,
+        "dur_s": 0.24,
+        "near_cut": false,
+        "on_beat": true,
+        "shot": 1
+      },
+      {
+        "t": 6.06,
+        "kind": "tonal",
+        "strength": 0.83,
+        "dur_s": 0.13,
+        "near_cut": false,
+        "on_beat": true,
+        "shot": 1
+      },
+      {
+        "t": 8.057,
+        "kind": "tonal",
+        "strength": 1.0,
+        "dur_s": 0.2,
+        "near_cut": false,
+        "on_beat": true,
+        "shot": 1
+      },
+      {
+        "t": 10.054,
+        "kind": "tonal",
+        "strength": 0.91,
+        "dur_s": 0.17,
+        "near_cut": false,
+        "on_beat": true,
+        "shot": 1
+      },
+      {
+        "t": 11.68,
+        "kind": "tonal",
+        "strength": 1.0,
+        "dur_s": 0.28,
+        "near_cut": false,
+        "on_beat": false,
+        "shot": 1
+      }
+    ]
+  },
+  "sheets": {
+    "note": "frame sheets are images on refs.video: call get_frames(\"REF-####\") to see them",
+    "transitions_index": [
+      {"shot": 1, "frame": 105, "type": "focus_pull", "page": 1, "block": 1},
+      {"shot": 1, "frame": 220, "type": "cut", "page": 1, "block": 2},
+      {"shot": 1, "frame": 230, "type": "focus_pull", "page": 1, "block": 3},
+      {"shot": 1, "frame": 536, "type": "cut", "page": 2, "block": 1},
+      {"shot": 1, "frame": 585, "type": "focus_pull", "page": 2, "block": 2},
+      {"shot": 1, "frame": 698, "type": "dip_to_dark", "page": 2, "block": 3}
+    ]
+  },
+  "notes": [
+    "3 hidden cuts / dips / reframes found inside v1 shots (luma-normalised frame difference): S1 cut at 3.667 s (f220), S1 cut at 8.933 s (f536), S1 dip_to_dark at 11.633 s (f698); listed in shots[].internal_changes",
+    "key low confidence (0.00): Bb minor vs A minor",
+    "cue sheet keeps 8 of 60 sound events (trimmed for this sample)",
+    "cap_h_px_1080 = estimated cap height in px if the frame were 1080 px tall (median error about 8 %)"
+  ],
+  "method": {
+    "version": "measure2.py 2.1.0",
+    "frames": "start_frame/end_frame at video.fps, end exclusive; shot boundaries are v1 cuts snapped to the frame where the picture difference peaks (moves are listed in notes); cuts v1 missed are not split into new shots, so shot numbers stay those of v1: see shots[].internal_changes",
+    "camera": "corners + pyramidal Lucas-Kanade (forward-backward checked) + RANSAC similarity on a 480x240 grey copy every 5 frame(s) (every frame in shots under 1.2 s); pan_x/pan_y = motion of the frame centre in % of width/height per s (+x = content moves right, +y = content moves down; pan_left = content moves right); zoom_per_s > 1 = content grows; speed = 0.1 s bins normalised to the shot peak (peak_speed_pct_s, in % of width per s at the frame edge); confidence = tracked share x inlier ratio, lowered when a second motion layer is present",
+    "segments": "camera and element motion split into moves that never cross a cut, dip, flash or reframe; a still stretch >= 0.25 s is its own static segment; each segment has total {dx_pct, dy_pct, scale, roll_deg, seconds} and its rates = total / seconds; the segment totals add (scales multiply) to the shot total; reframes (jumps) are listed separately and not in the totals",
+    "element_track": "element_motion.track: the moving element's box (x, y, w, h fractions) every 0.5 s from the points that move with it; carried through holds, never across a cut",
+    "internal_changes": "changes inside a v1 shot found with a luma-normalised frame difference (1 - correlation after removing each frame's brightness and contrast) and relative brightness steps: cut (detail does not survive), dip_to_dark, flash, reframe (one whole-frame transform explains the jump), focus_pull (edge sharpness changes >= 1.8x in 0.15-2 s, no cut), unknown (brightness step); t/frame = first frame of the change, frames = its length",
+    "cadence": "share of held (repeated) frames inside moving stretches: ones = every frame new, twos = 0.5; confidence from the number of moving frames and how clean the holds are; optional = fewer than 30 moving frames or confidence under 0.4",
+    "focus": "per 0.5 s, edge defocus from the re-blur ratio (Zhuo & Sim) in 7x12 blocks; box = blocks as sharp as the sharpest 10 %, blur_px_1080 = extra Gaussian sigma (= CSS blur radius) outside it if the frame were 1080 px tall; null when nothing with edges is defocused; motion blur can read as defocus",
+    "tempo": "librosa beat tracker on the percussive part; confidence from onset autocorrelation at the beat period and how stable the local tempo is (tempogram); downbeat = 4/4 phase with the strongest kick + harmonic-change + loudness accents",
+    "cues": "onsets and rising events; t = onset (hits) or peak (whoosh, riser); near_cut = within 2 frames of a boundary; on_beat = within 60 ms of a beat; syllables inside spoken words are dropped"
+  }
+}

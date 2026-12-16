@@ -1,0 +1,23 @@
+{
+  "name": "refs-starter-remotion",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Refs starter kit: the Remotion route",
+  "scripts": {
+    "dev": "node sync-assets.mjs && remotion studio src/index.ts",
+    "render": "node sync-assets.mjs && remotion render src/index.ts Film ../out/remotion.mp4",
+    "still": "node sync-assets.mjs && remotion still src/index.ts Film ../out/still.png",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.534",
+    "@remotion/motion-blur": "4.0.534",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "remotion": "4.0.534"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

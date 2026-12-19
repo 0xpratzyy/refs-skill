@@ -1,6 +1,6 @@
 # Refs for Claude Code (`refs` plugin)
 
-Plan and build launch videos, product demos, teasers and UGC ads from [Refs](https://refs.video): a library of more than 12,000 launch films taken apart shot by shot (cut timing, pacing, hook, palette, type, motion, sound, and a written blueprint).
+Plan and build launch videos, product demos, teasers and UGC ads from [Refs](https://refs.video): a library of more than 12,000 films (launch videos, demos, explainers and UGC ads) taken apart shot by shot (cut timing, pacing, hook, palette, type, motion, sound, and a written blueprint).
 
 The plugin adds three things:
 

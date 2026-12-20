@@ -31,7 +31,8 @@ A no is **P0** on the hook, a beat's core action, the end card or a "never" from
 10. Its own film: match the spine's cut rhythm, energy, and move mechanics closely; replace 100% of the subject,
     brand, copy, UI, and assets (never reuse another brand's footage, logo, music, or IP).
 11. Its feel: side by side with the spine at the same beats, the film looks as rich, as lit and as busy as the spine;
-    its motion is within about 2x of the spine's (`check_render` compares the moving/still share of both). Plainer or stiller
+    its motion is within about 2x of the spine's in every shot (`check_render` with `reference` measures both files
+    the same way: per-shot motion and the moving/still share). Plainer or stiller
     than the spine is P0.
 
 ## 4. Rate it honestly

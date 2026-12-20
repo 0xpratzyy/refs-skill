@@ -167,7 +167,9 @@ far inside the budget usually means a step was skipped.
 ### 6. 1 mandatory review round — `refs:check_render` (free) + visual contact sheet
 Always run **1 mandatory review round** from `review.md`: render a visual contact sheet side by side with the spine's
 `refs:get_frames` sheets, read the picture with words covered, and (in a shell, with the starter kit) run
-`node scripts/measure.mjs out/<film>.mp4` → `refs:check_render` (free on Pro) against the spine. Fix **all P0s** and
+`node scripts/measure.mjs out/<film>.mp4` → `refs:check_render` (free on Pro) against the spine. Measure the spine's own
+download (`REF-xxxx.mp4` from step 3b) the same way and pass it as `reference`, so motion is checked shot by shot on
+one scale; without it a render that is calmer everywhere still passes. Fix **all P0s** and
 re-render. Only run a 2nd round if a P0 still fails or the user asks. Tell the user which audio nobody has listened to
 (and clearly mark any placeholder bed *"swap music before posting"*).
 

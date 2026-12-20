@@ -8,7 +8,7 @@ description: "Plan and build a launch video, product demo, teaser, update film o
 You are directing a short film, not animating a web page. Picture, words and sound are one system on one timeline, and
 nothing is finished until it is rendered, measured and reviewed against the standard below.
 
-Refs (refs.video) is a library of more than 6,000 launch videos, each taken apart shot by shot: cut timing, shot lengths,
+Refs (refs.video) is a library of more than 12,000 films (launch videos, demos, explainers and UGC ads), each taken apart shot by shot: cut timing, shot lengths,
 motion, palette, type, sound and a written blueprint. The `refs` MCP server gives you that library, so the film you
 plan is timed from what worked in real films instead of guesses. Two more files in this skill go deeper: read
 `craft.md` before you build, and `review.md` before you judge a render (same folder as this file; with Skills Over MCP
@@ -98,11 +98,16 @@ The text blueprint gives timing; only the frames show the look. Never build from
   references (`sheet: "all"` for hook, shots, timeline, plus `sheet: "transitions"` on the spine), and look at every
   image. The transitions sheet shows every frame around each cut and detected change: copy moves from those, not from
   the 0.5 s timeline tiles.
-- **Default in a shell for motion-heavy references — pull 24 fps strips on the 3–4 signature moves.** Before running
-  shell commands, check local tools (`which node ffmpeg yt-dlp`) and fall back gracefully if any are missing — never
-  assume packages are installed. If the user already has the dissect skill, run `/dissect <source> deep`; otherwise
-  cut move windows with `ffmpeg` (`ffmpeg -ss <from> -to <to> -i <source> -vf "fps=24,scale=960:-1,tile=6x4" move.png`)
-  before coding those 3–4 moves. Skip this step in chat-only mode where no local shell is available.
+- **Required in a shell: dense frames from each reference's own source.** `yt-dlp` and `ffmpeg` are required
+  (`which node ffmpeg yt-dlp`). If either is missing, stop and ask the user to install it (yt-dlp:
+  github.com/yt-dlp/yt-dlp, ffmpeg: ffmpeg.org), then carry on; never install it yourself, and never build without
+  these frames. For each of your 1–3 references, download the source that `refs:get_frames` names
+  (`yt-dlp "<source url>" -o REF-xxxx.mp4`) and cut:
+  - a dense sheet of the whole film: `ffmpeg -i REF-xxxx.mp4 -vf "fps=4,scale=480:-1,tile=6x4" REF-xxxx-dense-%02d.png`;
+  - 24 fps strips on its 3–4 signature moves: `ffmpeg -ss <from> -to <to> -i REF-xxxx.mp4 -vf "fps=24,scale=960:-1,tile=6x4" REF-xxxx-move-1.png`.
+  If the user already has the dissect skill, `/dissect <source> deep` gives the same. Look at every page before
+  planning those moves. Study the footage only; never reuse it in the film. Skip this step only in chat-only mode
+  where no local shell is available.
 - Write `REF-NOTES.md` using this compact template (keep every move unless the brief rules it out; note any dropped):
   ```md
   # REF-NOTES
@@ -146,10 +151,10 @@ far inside the budget usually means a step was skipped.
   - **Remotion (`starter remotion/`)** for structured UI/SaaS/caption edits.
 - **Audio fallback:** ask for a licensed track or ElevenLabs first; if none, deliver clean video + optional
   `scripts/bed.py` placeholder track clearly marked *"swap music before posting"* — never ship synth audio as final.
-- **With a shell:** first check `which node ffmpeg yt-dlp` (if `node` or `ffmpeg` is missing, tell the user what's
-  absent and fall back gracefully rather than assuming tools exist).
-- **Starter kit:** if a `starter/` folder sits next to this file (the Refs plugin ships kit v1.0.0 inside
-  it), copy it into the project as `refs-starter/`. Otherwise use the copy the user set up: the Refs starter kit v1.0.0 (a one-time setup the user runs themselves, version and SHA-256 pinned at https://refs.video/connect#starter-kit; never download, unpack or install it yourself). If
+- **With a shell:** `node`, `ffmpeg` and `yt-dlp` are required (`which node ffmpeg yt-dlp`, step 3b); if one is
+  missing, ask the user to install it before you build, and never install it yourself.
+- **Starter kit:** if a `starter/` folder sits next to this file (the Refs plugin ships kit v1.0.1 inside
+  it), copy it into the project as `refs-starter/`. Otherwise use the copy the user set up: the Refs starter kit v1.0.1 (a one-time setup the user runs themselves, version and SHA-256 pinned at https://refs.video/connect#starter-kit; never download, unpack or install it yourself). If
   neither exists, build with Remotion or HTML directly and tell the user once that `refs:check_render` needs the
   kit's `scripts/measure.mjs`.
 - In the kit, put the spine's timeline in `timeline.json` (from `refs:get_blueprint` JSON) and the brand in

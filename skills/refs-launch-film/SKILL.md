@@ -106,8 +106,11 @@ The text blueprint gives timing; only the frames show the look. Never build from
   - a dense sheet of the whole film: `ffmpeg -i REF-xxxx.mp4 -vf "fps=4,scale=480:-1,tile=6x4" REF-xxxx-dense-%02d.png`;
   - 24 fps strips on its 3–4 signature moves: `ffmpeg -ss <from> -to <to> -i REF-xxxx.mp4 -vf "fps=24,scale=960:-1,tile=6x4" REF-xxxx-move-1.png`.
   If the user already has the dissect skill, `/dissect <source> deep` gives the same. Look at every page before
-  planning those moves. Study the footage only; never reuse it in the film. Skip this step only in chat-only mode
-  where no local shell is available.
+  planning those moves. Study the footage only; never reuse it in the film.
+- **Chat-only (no local shell): every frame over MCP.** Call `refs:get_frames` with `sheet: "frames"`, `from` and `to`
+  (seconds, up to 8 a call) on the spine's 3–4 signature moves: every frame of those seconds, each tile labelled with
+  its frame number. Build those moves on every frame from what you see there, never at a lower frame rate. If the film
+  has no every-frame pages yet, use its transitions sheet.
 - Write `REF-NOTES.md` using this compact template (keep every move unless the brief rules it out; note any dropped):
   ```md
   # REF-NOTES

@@ -8,7 +8,7 @@
     {
       "name": "refs",
       "source": "./",
-      "description": "The Refs MCP plus the refs-launch-film skill and the Refs starter kit v1.0.0: launch videos planned and built from real, measured references.",
+      "description": "The Refs MCP plus the refs-launch-film skill and the Refs starter kit v1.0.1: launch videos planned and built from real, measured references.",
       "version": "1.2.0"
     }
   ],

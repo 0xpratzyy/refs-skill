@@ -9,7 +9,7 @@
       "name": "refs",
       "source": "./",
       "description": "The Refs MCP plus the refs-launch-film skill and the Refs starter kit v1.0.0: launch videos planned and built from real, measured references.",
-      "version": "1.1.0"
+      "version": "1.2.0"
     }
   ],
   "description": "Refs for Claude: launch videos planned and built from 12,000+ real, measured launch films."

@@ -23,6 +23,8 @@
  *   score 0-1 = how strong the change is.
  * - luma: mean and 95th-percentile luma (0-1, Rec.709 as ffmpeg's grey) per 0.25 s; sample i is centred on i x 0.25 s.
  * - motion: mean absolute frame-to-frame difference (0-1) per 0.25 s, same bins.
+ * - motion.cadence: how often the picture changes where it moves (ones, twos, threes or ~N fps), so check_render
+ *   can tell whether held drawings already match the reference.
  * - motion.density: how much of the film is in motion, on the scale Refs measures its library with: grey 160x90 at
  *   24 fps, d = mean absolute difference between consecutive frames (0-255); cuts (d > 40) are left out; moving_pct =
  *   share of frame pairs with d > 1.5, still_pct = share of non-cut pairs with d < 0.6, median_change = median d.
@@ -454,6 +456,31 @@ async function audioLoudness(file) {
   };
 }
 
+/** Animation cadence of the render: in stretches that move, how many frames show a new picture. On ones every frame
+ *  changes; on twos every other one; a held 20 fps inside 60 fps changes one frame in three. Cuts and the frames next
+ *  to them are left out. null when under half a second moves (nothing to judge). */
+function renderCadence(D, cutFrames, fps) {
+  const n = D.length;
+  const nearCut = new Set();
+  for (const c of cutFrames) for (let k = c - 1; k <= c + 1; k++) nearCut.add(k);
+  const R = Math.max(2, Math.round(fps / 12));
+  let changed = 0, total = 0;
+  for (let k = 1; k < n; k++) {
+    if (nearCut.has(k)) continue;
+    let peak = 0;
+    for (let j = Math.max(1, k - R); j <= Math.min(n - 1, k + R); j++) if (!nearCut.has(j)) peak = Math.max(peak, D[j]);
+    if (peak < 0.004) continue; // a still stretch: says nothing about cadence
+    total++;
+    if (D[k] > Math.max(0.0012, 0.2 * peak)) changed++;
+  }
+  if (total < fps / 2) return null;
+  const r = changed / total;
+  const unique = fps * r;
+  const step = Math.round(1 / Math.max(r, 1e-6));
+  const label = r >= 0.85 ? "ones" : Math.abs(1 / r - step) < 0.2 && step >= 2 && step <= 4 ? ["", "", "twos", "threes", "fours"][step] : `~${Math.round(unique)} fps`;
+  return { label, unique_fps: round(unique, 2), hold_share: round(1 - r, 3), moving_frames: total };
+}
+
 /** Motion density exactly as Refs measures its films (grey 160x90 at 24 fps, frame-to-frame mean absolute difference
  *  0-255; cut > 40, moving > 1.5, still < 0.6), so check_render compares like with like. Null if it can't decode. */
 async function motionDensity(file) {
@@ -546,6 +573,7 @@ export async function measure(file, { debug = false } = {}) {
   }
   const fps = info.fps;
   const cuts = findCuts(s, scene, fps);
+  const cadence = renderCadence(s.D, cuts.map((c) => c.frame), fps);
   const out = {
     kind: "refs-render-measure",
     version: 1,
@@ -556,7 +584,7 @@ export async function measure(file, { debug = false } = {}) {
     height: info.height,
     cuts,
     luma: { step_s: STEP_S, mean: bins(s.Y, fps, nFrames, 3), p95: bins(s.P95, fps, nFrames, 3) },
-    motion: { step_s: STEP_S, diff: bins(s.D, fps, nFrames, 4), ...(density ? { density } : {}) },
+    motion: { step_s: STEP_S, diff: bins(s.D, fps, nFrames, 4), ...(density ? { density } : {}), ...(cadence ? { cadence } : {}) },
     audio: { has_audio: info.hasAudio, ...audio },
   };
   if (debug) Object.defineProperty(out, "debug", { value: { ...s, thumbs: undefined, scene, aw, ah }, enumerable: false });

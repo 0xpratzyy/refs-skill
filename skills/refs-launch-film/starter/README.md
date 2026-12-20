@@ -13,7 +13,7 @@ Rebuild a Refs blueprint as your own film without rebuilding the plumbing. The k
 
 ## Version
 
-This is **v1.0.0** of the kit. Each version is published once and never changed, at
+This is **v1.0.1** of the kit. Each version is published once and never changed, at
 `https://refs.video/starter/refs-starter-<version>.zip`, with its SHA-256 next to it on https://refs.video/connect#starter-kit.
 Both routes ship a `package-lock.json`, so `npm ci` installs exactly the versions the kit was tested with.
 

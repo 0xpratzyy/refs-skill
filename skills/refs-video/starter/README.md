@@ -13,7 +13,7 @@ Rebuild a Refs blueprint as your own film without rebuilding the plumbing. The k
 
 ## Version
 
-This is **v1.0.1** of the kit. Each version is published once and never changed, at
+This is **v1.0.2** of the kit. Each version is published once and never changed, at
 `https://refs.video/starter/refs-starter-<version>.zip`, with its SHA-256 next to it on https://refs.video/connect#starter-kit.
 Both routes ship a `package-lock.json`, so `npm ci` installs exactly the versions the kit was tested with.
 
@@ -109,11 +109,9 @@ Once `audio/master.wav` exists, the Remotion Studio and render play it too.
 
 ### 5. Check it against the reference
 
-```sh
-node scripts/measure.mjs out/video.mp4 > render.json
-```
+Ask your agent to call `check_render` (free on Pro) with your reference id. A fresh helper on your computer watches `out/video.mp4` beside the reference and writes what to fix first; your video is never sent anywhere. Fix, render again, and check again, up to three rounds.
 
-Then ask your agent to call `check_render` (free on Pro) with your reference id, that JSON as `render`, and `target` set to where you'll post it (`x`, `youtube`, `tiktok` or `web`: the same names as the master.sh presets). It scores cut timing, brightness, motion, loudness and format, and gives frame-exact fixes. Fix, re-render, measure, repeat.
+`node scripts/measure.mjs out/video.mp4` prints the cuts, brightness, motion and loudness on their own, if you want the numbers.
 
 ## Good to know
 

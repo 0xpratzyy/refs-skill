@@ -24,7 +24,7 @@ Panel 1    0–2.5 s
   Said:           "the exact words"
   Sound:
   Into the next:  what carries across, and how (cut / match cut / push / morph …)
-  Made from:      have it / will build it / you need to film it
+  Made from:      have it / will build it / stand-in / you need to film it
 Panel 2 …
 ```
 
@@ -42,8 +42,10 @@ next). Fix before you build:
    speech are the exception: they follow the voice.
 6. Shot lengths vary. One moment is allowed to breathe.
 7. What the first three seconds promise is paid off, and you can point to the shot.
-8. Everything shown exists: marked *have it*, *will build it* or *user must film it*.
-9. Each reference has one named job, and nothing in the plan belongs to it.
+8. Everything shown is marked *have it*, *will build it*, *stand-in* or *user must film it*, and the product is seen doing
+   its job in at least one shot.
+9. Every second of the spine has been opened, up to its last frame; fetch what you skipped. Each reference has one named
+   job, and nothing in the plan belongs to it.
 
 ## The handover
 For a chat that can't build, or to continue in another app. Fill in every line and give it whole, in one code block. Say:
@@ -71,9 +73,10 @@ Shots
 2. …
 
 Before you build
-1. Ask me for whatever is missing. Don't invent screens, people, features or numbers.
+1. Ask me for whatever is missing, real footage first. Don't invent people, features or numbers; if you have to stand in
+   for a screen, tell me.
 2. Look at every second of the first reference (get_frames, sheet "frames", or its sheets if it has none; over 3 minutes,
    its opening, its end and the moments we use).
-3. Show me 3–4 finished frames, or a rough cut if there's a voice or footage.
+3. Show me 3–4 finished frames, or a rough cut if there's a voice or footage, within about 10 minutes.
 4. Build it all, review it with review.md, run check_render and fix the weakest parts.
 ```

@@ -37,7 +37,9 @@ picture about every 3.6 s; first cut at 2.7 s; the hook is said in about 10 word
 Looks like a person made it, sells like an ad. Formats in the library: talking head, voiceover B-roll, tutorial, screen
 demo (26 s), skit (38 s), POV (27 s), trend or meme (18 s), text on a selfie clip (14 s, 11 words, 6 in 10 a single shot),
 slideshow (20 s), street interview (44 s), before and after (19 s), testimonial (51 s).
-- **Need:** the product's real screens or the thing itself, who it's for, and who can be on camera. `refs:ugc_formats_for_app`
+- **Need:** the product's real screens or the thing itself, who it's for, and who can be on camera. Ask for 15 seconds of
+  phone footage of the product in use, even with nobody in it: a hand, a desk, a real screen. A drawn laptop in a drawn
+  room looks computer-made however well it's lit; without footage, use the plain screen recording full frame instead. `refs:ugc_formats_for_app`
   suggests formats for an app; `refs:ugc_scan` studies competitors' ads, and only after the user agrees.
 - **Hook, first 3 seconds:** a curiosity gap is the most common, then a visual surprise, a bold claim, a question, a
   relatable pain. Hook text is 6–8 words and matches what is said or adds to it.
@@ -45,6 +47,7 @@ slideshow (20 s), street interview (44 s), before and after (19 s), testimonial 
   never as a logo.
 - **Rough is right:** real light, a phone, a lived-in place. Polished lighting, slow logo reveals and ad language make
   people swipe. Clean sound still matters.
+- Before and after sit side by side or back to back, in the same framing, or the change is missed.
 - End on the result and one plain action. Give 3 hook versions over the same body so they can be tested.
 - You can write, plan, cut and caption it. Real people have to be filmed, or already be in the user's clips. Paid
   creators need an ad label, and nobody says something untrue about their own experience.
@@ -72,8 +75,10 @@ A product, feature or company announced with a built film (16:9: 50 s, 12 shots,
 9 shots; teasers 19 s, 3 shots). Default 15–35 s; longer only when the story earns it.
 - **Need:** the link or screens, the logo, where it's posted, the one thing to remember.
 - An idea that happens and turns, 3–5 beats, **one element carried from the first frame to the end card**. The product
-  shows up doing its job by the turn. Include one idea with no interface at all and one that feels risky.
-- No product to look at? Don't draw a made-up app: make an idea-led film from what the user told you.
+  shows up doing its job by the turn. Among your five ideas, include one told through an object or a person and one that feels risky.
+- By the halfway point a stranger can say what the product is and what it does. A lovely film about something else (a
+  coffee, a house) with the name at the end is an ad for the coffee.
+- No product to look at? Use a plain stand-in (SKILL.md, step 1) and say it is one.
 - If it's about a change, make before and after impossible to miss.
 - Weak on sight: "words, phone, words, phone, logo", a tour of features, "Introducing…", explaining before anyone cares.
 - **Find:** `category: "launch"` or `"teaser"`, `sort: "recommended"`.

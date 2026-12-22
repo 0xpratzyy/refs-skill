@@ -49,7 +49,8 @@ How, in Remotion or HTML:
 - Lines arrive whole or in 2–3 chunks, not word by word, and not all the same way. Give the film one type moment.
 
 ## The product on screen
-- Real screens only, captured or rebuilt exactly, at film size, with their real strings. Fill the frame with the part
+- Real screens, captured or rebuilt exactly, at film size, with their real strings. A stand-in is for when there are none:
+  one or two plain screens, readable words, no logo that isn't theirs. Fill the frame with the part
   that matters, not the whole window. No account names, emails or other tabs.
 - The product *does* something in every product shot: input becomes output in steps. Never cut from the request to the
   finished result.
@@ -101,7 +102,7 @@ A sheet of stills hides bad motion. For every cut, entrance and hand-over, look 
 - Render the whole draft early, at half size and 30 fps, and look at a sheet of its frames, not one frame at a time.
 - Remotion: write every time in seconds and register a second 30 fps composition for drafts, rendered with
   `--scale=0.5`; `--frames=120-240` renders only the part that changed. If a frame takes
-  over a second at half size, make the scene cheaper (fewer passes, baked grain, still backgrounds) before going on.
+  over half a second at half size, make the scene cheaper (fewer passes, baked grain, still backgrounds) before going on.
 - To change only the sound, remux instead of rendering again. Tag BT.709. Never upscale the final.
 - Remotion: `background-clip: text` renders as a solid bar, use a mask; very heavy films can crash in one pass, so
   render sections and join them; setting `ctx.font` resets `fontStretch`.

@@ -16,8 +16,10 @@ each, without looking at your notes:
 A no on 1–5 is fixed before anything else.
 1. The first frame has a subject, and something happens or is said by 0.5 s.
 2. The hook is paid off, and each part leads to the next.
-3. It's true: real screens, people, words and checked numbers, or clearly not a claim.
-4. Every word can be read or heard: on screen long enough, clear of the app's buttons, spelled right.
+3. It's true: real screens (or stand-ins you'll name to the user), people, words and checked numbers. The product is seen
+   doing its job.
+4. Every word can be read or heard: on screen long enough, clear of the app's buttons, spelled right. Open one full-size
+   frame of each line of text: no letter is cut off, and nothing busy runs behind it.
 5. It fits its kind. A UGC ad feels like a person, a demo shows the real product, a launch film has one idea that turns.
 6. Nothing freezes, flashes, jumps or goes empty by accident (craft.md, Check the motion).
 7. Shot lengths vary, and cuts land on a movement, a beat or a word.

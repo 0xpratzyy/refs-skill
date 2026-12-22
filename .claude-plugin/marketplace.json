@@ -9,7 +9,7 @@
       "name": "refs",
       "source": "./",
       "description": "The Refs MCP plus the refs-video skill and the Refs starter kit v1.0.2: any kind of video, planned and made from real, measured references.",
-      "version": "2.0.0"
+      "version": "2.1.0"
     }
   ],
   "description": "Refs for Claude: make any kind of video from 12,000+ real, measured films (launch videos, demos, explainers and UGC ads)."

@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
- * Measure a rendered film so the Refs MCP tool `check_render` can compare it with the reference it was built from.
+ * Measure a rendered film: cuts, brightness, motion, loudness and format, as JSON for you to read.
  *
  *   node scripts/measure.mjs out/video.mp4 > render.json
  *
- * Then call check_render(id: "REF-####", render: <the JSON>). Needs Node 20+ and ffmpeg + ffprobe on PATH, nothing
+ * To have the film judged beside its reference, ask your agent for check_render(id: "REF-####"). Needs Node 20+ and ffmpeg + ffprobe on PATH, nothing
  * else. The picture is decoded once at 256 px (cuts, brightness, motion) while a second ffmpeg reads the audio
  * (EBU R128 loudness): a 60 s 1080p film takes seconds, not minutes.
  *
@@ -596,7 +596,7 @@ async function main() {
   if (!args.length || args.includes("-h") || args.includes("--help")) {
     process.stderr.write(
       "Usage: node scripts/measure.mjs <video> > render.json\n" +
-        "Measures cuts, brightness, motion and loudness for the Refs MCP tool check_render.\n" +
+        "Measures cuts, brightness, motion and loudness of a rendered film.\n" +
         "Needs ffmpeg and ffprobe on PATH.\n",
     );
     process.exit(args.length ? 0 : 1);

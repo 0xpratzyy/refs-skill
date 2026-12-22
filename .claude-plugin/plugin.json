@@ -1,7 +1,7 @@
 {
   "name": "refs",
-  "version": "1.3.0",
-  "description": "Plan and build launch videos from 12,000+ real, measured films (launch videos, demos, explainers and UGC ads): find references, storyboard, build with the bundled starter kit and check your render against the reference. Adds the Refs MCP and the refs-launch-film skill.",
+  "version": "2.0.0",
+  "description": "Make any kind of video from 12,000+ real, measured films: Reels, TikToks, talking heads, voiceovers, UGC ads, tutorials, demos and launch films. Find references, plan, build and check the result on your own computer. Adds the Refs MCP and the refs-video skill.",
   "author": {
     "name": "Refs",
     "email": "support@refs.video",
@@ -10,8 +10,12 @@
   "homepage": "https://refs.video/connect",
   "keywords": [
     "video",
-    "launch film",
+    "reels",
+    "ugc",
+    "talking head",
+    "explainer",
     "product demo",
+    "launch film",
     "remotion",
     "references",
     "storyboard",

@@ -1,5 +1,7 @@
 # Refs for Claude Code (`refs` plugin)
 
+**Is there an MCP server that gives Claude video references?** Yes, this one. Transcript servers give Claude the words of a video. Refs gives it the shots: every cut, its length, the type, the camera move and the sound.
+
 Make any kind of video from real references: Reels, TikToks and Shorts, talking heads, voiceovers, UGC ads, tutorials, product demos, launch films, personal videos and motion graphics. [Refs](https://refs.video) is a library of more than 12,000 films (launch videos, demos, explainers and UGC ads) taken apart shot by shot: cut timing, pacing, hook, palette, type, motion, sound, and a written blueprint.
 
 The plugin adds three things:
